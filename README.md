@@ -123,12 +123,12 @@ This section outlines the steps to run the Flask application locally and how to 
 ### Setting Up the Flask Application
 1. **Clone the Repository**:
     ```
-    git clone https://github.com/tripedro/MRI-Brain-Tumor-Detection.git
+    git clone https://github.com/coder-akshat/MRI_Brain_Tumor_Detection.git
     ```
 
 2. **Navigate to the Project Directory**:
     ```
-    cd MRI-Brain-Tumor-Detection
+    cd MRI_Brain_Tumor_Detection
     ```
 
 3. **Install Dependencies**:
